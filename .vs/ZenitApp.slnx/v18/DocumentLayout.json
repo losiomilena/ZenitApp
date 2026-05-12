@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|c:\\users\\milel\\onedrive\\desktop\\estudio\\dab 2026\\programacion\\tercera evaluacion\\zenitapp\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|c:\\users\\milel\\onedrive\\desktop\\estudio\\dab 2026\\programacion\\tercera evaluacion\\zenitapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|c:\\users\\milel\\onedrive\\desktop\\estudio\\dab 2026\\programacion\\tercera evaluacion\\zenitapp\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{8D4DABD3-5E07-A5F9-564F-2FC3E9F0C033}|ZenitApp.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAvwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:06:00.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:02:50.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "readMe.md",
+              "DocumentMoniker": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\readMe.md",
+              "RelativeDocumentMoniker": "readMe.md",
+              "ToolTip": "C:\\Users\\milel\\OneDrive\\Desktop\\ESTUDIO\\DAB 2026\\programacion\\TERCERA EVALUACION\\ZenitApp\\readMe.md",
+              "RelativeToolTip": "readMe.md",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-12T16:34:34.12Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

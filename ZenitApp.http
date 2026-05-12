@@ -1,0 +1,6 @@
+@ZenitApp_HostAddress = http://localhost:5047
+
+GET {{ZenitApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
